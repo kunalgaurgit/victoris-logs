@@ -8,3 +8,12 @@
 2026-12-08 11:23:59.912 INFO DriveService: rounds: avg 1103 ms, fast avg 628 ms, multi=off
 2026-12-08 11:24:33.039 INFO DriveService: Trip saved: 2.641106666666666 km
 2026-12-08 11:24:38.620 INFO Sync: Synced trip 1796708788296
+2026-12-08 11:25:47.688 INFO DriveService: rounds: avg 1077 ms, fast avg 678 ms, multi=off
+2026-12-08 11:27:50.940 INFO DriveService: rounds: avg 1232 ms, fast avg 769 ms, multi=off
+2026-12-08 11:28:05.054 INFO DriveService: CNG fill detected: 37.0 -> 153.05 bar
+2026-12-08 11:30:00.948 INFO DriveService: rounds: avg 1299 ms, fast avg 724 ms, multi=off
+2026-12-08 11:31:49.270 INFO DriveService: rounds: avg 1083 ms, fast avg 617 ms, multi=off
+2026-12-08 11:33:48.288 INFO DriveService: rounds: avg 1190 ms, fast avg 673 ms, multi=off
+2026-12-08 11:35:46.582 INFO DriveService: rounds: avg 1182 ms, fast avg 668 ms, multi=off
+2026-12-08 11:36:39.966 INFO DriveService: Trip saved: 2.398943055555559 km
+2026-12-08 11:36:47.198 INFO Sync: Synced trip 1796709273004

@@ -155,3 +155,37 @@ java.io.IOException: Broken pipe
 2026-12-08 14:20:38.958 INFO DriveService: rounds: avg 1098 ms, fast avg 624 ms, multi=off
 2026-12-08 14:21:01.891 INFO DriveService: Trip saved: 19.478923888888872 km
 2026-12-08 14:21:08.170 INFO Sync: Synced trip 1796716663271
+2026-12-08 14:22:51.399 INFO DriveService: rounds: avg 1324 ms, fast avg 840 ms, multi=off
+2026-12-08 14:24:57.700 INFO DriveService: rounds: avg 1262 ms, fast avg 735 ms, multi=off
+2026-12-08 14:27:22.217 INFO DriveService: rounds: avg 1444 ms, fast avg 810 ms, multi=off
+2026-12-08 14:29:12.916 INFO DriveService: rounds: avg 1106 ms, fast avg 633 ms, multi=off
+2026-12-08 14:31:04.150 INFO DriveService: rounds: avg 1112 ms, fast avg 625 ms, multi=off
+2026-12-08 14:32:54.584 INFO DriveService: rounds: avg 1104 ms, fast avg 623 ms, multi=off
+2026-12-08 14:34:45.845 INFO DriveService: rounds: avg 1112 ms, fast avg 624 ms, multi=off
+2026-12-08 14:36:36.233 INFO DriveService: rounds: avg 1103 ms, fast avg 621 ms, multi=off
+2026-12-08 14:38:29.840 INFO DriveService: rounds: avg 1135 ms, fast avg 621 ms, multi=off
+2026-12-08 14:40:41.463 INFO DriveService: rounds: avg 1316 ms, fast avg 704 ms, multi=off
+2026-12-08 14:42:52.884 INFO DriveService: rounds: avg 1314 ms, fast avg 693 ms, multi=off
+2026-12-08 14:44:57.144 INFO DriveService: rounds: avg 1242 ms, fast avg 701 ms, multi=off
+2026-12-08 14:46:46.688 INFO DriveService: rounds: avg 1095 ms, fast avg 625 ms, multi=off
+2026-12-08 14:48:40.916 INFO DriveService: rounds: avg 1142 ms, fast avg 648 ms, multi=off
+2026-12-08 14:50:56.197 INFO DriveService: rounds: avg 1352 ms, fast avg 758 ms, multi=off
+2026-12-08 14:52:46.177 INFO DriveService: rounds: avg 1099 ms, fast avg 629 ms, multi=off
+2026-12-08 14:54:37.455 INFO DriveService: rounds: avg 1112 ms, fast avg 625 ms, multi=off
+2026-12-08 14:56:26.936 INFO DriveService: rounds: avg 1094 ms, fast avg 625 ms, multi=off
+2026-12-08 14:58:16.352 INFO DriveService: rounds: avg 1094 ms, fast avg 616 ms, multi=off
+2026-12-08 15:00:08.321 INFO DriveService: rounds: avg 1119 ms, fast avg 620 ms, multi=off
+2026-12-08 15:01:56.457 INFO DriveService: rounds: avg 1081 ms, fast avg 621 ms, multi=off
+2026-12-08 15:03:46.031 INFO DriveService: rounds: avg 1095 ms, fast avg 622 ms, multi=off
+2026-12-08 15:05:39.289 INFO DriveService: rounds: avg 1132 ms, fast avg 621 ms, multi=off
+2026-12-08 15:07:48.543 INFO DriveService: rounds: avg 1292 ms, fast avg 709 ms, multi=off
+2026-12-08 15:09:59.936 INFO DriveService: rounds: avg 1313 ms, fast avg 744 ms, multi=off
+2026-12-08 15:11:51.296 INFO DriveService: rounds: avg 1113 ms, fast avg 625 ms, multi=off
+2026-12-08 15:13:40.543 INFO DriveService: rounds: avg 1092 ms, fast avg 622 ms, multi=off
+2026-12-08 15:15:30.400 INFO DriveService: rounds: avg 1098 ms, fast avg 624 ms, multi=off
+2026-12-08 15:17:19.820 INFO DriveService: rounds: avg 1094 ms, fast avg 619 ms, multi=off
+2026-12-08 15:19:09.412 INFO DriveService: rounds: avg 1095 ms, fast avg 624 ms, multi=off
+2026-12-08 15:21:05.423 INFO DriveService: rounds: avg 1160 ms, fast avg 661 ms, multi=off
+2026-12-08 15:23:05.193 INFO DriveService: rounds: avg 1197 ms, fast avg 676 ms, multi=off
+2026-12-08 15:23:33.747 INFO DriveService: Trip saved: 24.072569722222244 km
+2026-12-08 15:23:56.209 INFO Sync: Synced trip 1796719861859

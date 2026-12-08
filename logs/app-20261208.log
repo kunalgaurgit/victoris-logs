@@ -189,3 +189,85 @@ java.io.IOException: Broken pipe
 2026-12-08 15:23:05.193 INFO DriveService: rounds: avg 1197 ms, fast avg 676 ms, multi=off
 2026-12-08 15:23:33.747 INFO DriveService: Trip saved: 24.072569722222244 km
 2026-12-08 15:23:56.209 INFO Sync: Synced trip 1796719861859
+2026-12-08 15:24:14.937 ERROR DriveService: Loop error, reconnecting
+java.io.IOException: Broken pipe
+	at android.net.LocalSocketImpl.writeba_native(Native Method)
+	at android.net.LocalSocketImpl.-$$Nest$mwriteba_native(LocalSocketImpl.java:0)
+	at android.net.LocalSocketImpl$SocketOutputStream.write(LocalSocketImpl.java:144)
+	at android.bluetooth.BluetoothSocket.write(BluetoothSocket.java:1142)
+	at android.bluetooth.BluetoothOutputStream.write(BluetoothOutputStream.java:77)
+	at java.io.OutputStream.write(OutputStream.java:127)
+	at com.victoris.ledger.obd.SppTransport$write$2.invokeSuspend(SppTransport.kt:69)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:8)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:42)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:164)
+	at kotlinx.coroutines.BuildersKt.withContext(dex-id-3aa8ae8ef9c99bb681c398dd41d5275a314b0c57-45659:1)
+	at com.victoris.ledger.obd.SppTransport.write(SppTransport.kt:68)
+	at com.victoris.ledger.obd.Elm327.command(Elm327.kt:49)
+	at com.victoris.ledger.obd.Elm327.readPid(Elm327.kt:186)
+	at com.victoris.ledger.obd.Elm327.readPid$default(Elm327.kt:185)
+	at com.victoris.ledger.obd.DriveService.safeReadPid(DriveService.kt:1164)
+	at com.victoris.ledger.obd.DriveService.runDriveLoop(DriveService.kt:544)
+	at com.victoris.ledger.obd.DriveService.access$runDriveLoop(DriveService.kt:113)
+	at com.victoris.ledger.obd.DriveService$runDriveLoop$1.invokeSuspend(DriveService.kt:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.internal.ScopeCoroutine.afterResume(Scopes.kt:28)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:100)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:46)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:99)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:113)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:589)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:823)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
+
+2026-12-08 17:17:42.763 ERROR DriveService: Connection failed, reconnecting
+kotlinx.coroutines.JobCancellationException: StandaloneCoroutine was cancelled; job=StandaloneCoroutine{Cancelling}@f15a7ec
+
+2026-12-08 17:18:43.370 INFO DriveService: Connected to OBD, timing suffix
+2026-12-08 17:18:43.373 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-08 17:18:46.989 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff1a201a131a301a4d1a201a131a301a4dffffff470cd1ffffff00348254ff15ff0017ffffffffffffffffff0002ff6100f100baff1f5534aeffffff09ce07bd34ae06dbffffffffffffb4930576ffffffff3157313730303035ffffffffff00ff058fff0032030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9822.0
+2026-12-08 17:19:02.004 INFO DriveService: Connected to OBD, timing suffix
+2026-12-08 17:19:02.011 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-08 17:19:05.936 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff13d013f01393136013d013f013931360ffffff300c25ffffff00288257ff0eff0017ffffffffffffffffff0002ff6200e300bcff1f363444ffffff094e07ad344406d7ffffffffffffb4930576ffffffff3157313730303035ffffffffff00ff058fff0032030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9817.0
+2026-12-08 17:19:11.833 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-08 17:21:13.013 INFO DriveService: rounds: avg 1270 ms, fast avg 717 ms, multi=off
+2026-12-08 17:23:03.736 INFO DriveService: rounds: avg 1107 ms, fast avg 631 ms, multi=off
+2026-12-08 17:24:55.114 INFO DriveService: rounds: avg 1113 ms, fast avg 629 ms, multi=off
+2026-12-08 17:26:46.206 INFO DriveService: rounds: avg 1110 ms, fast avg 626 ms, multi=off
+2026-12-08 17:28:35.260 INFO DriveService: rounds: avg 1090 ms, fast avg 626 ms, multi=off
+2026-12-08 17:30:26.564 INFO DriveService: rounds: avg 1113 ms, fast avg 633 ms, multi=off
+2026-12-08 17:32:16.945 INFO DriveService: rounds: avg 1103 ms, fast avg 626 ms, multi=off
+2026-12-08 17:34:07.308 INFO DriveService: rounds: avg 1103 ms, fast avg 630 ms, multi=off
+2026-12-08 17:35:58.039 INFO DriveService: rounds: avg 1107 ms, fast avg 629 ms, multi=off
+2026-12-08 17:38:07.353 INFO DriveService: rounds: avg 1293 ms, fast avg 710 ms, multi=off
+2026-12-08 17:39:59.047 INFO DriveService: rounds: avg 1116 ms, fast avg 622 ms, multi=off
+2026-12-08 17:41:48.758 INFO DriveService: rounds: avg 1097 ms, fast avg 625 ms, multi=off
+2026-12-08 17:43:38.904 INFO DriveService: rounds: avg 1101 ms, fast avg 623 ms, multi=off
+2026-12-08 17:45:27.776 INFO DriveService: rounds: avg 1088 ms, fast avg 625 ms, multi=off
+2026-12-08 17:47:16.644 INFO DriveService: rounds: avg 1088 ms, fast avg 620 ms, multi=off
+2026-12-08 17:49:05.907 INFO DriveService: rounds: avg 1092 ms, fast avg 622 ms, multi=off
+2026-12-08 17:50:55.257 INFO DriveService: rounds: avg 1093 ms, fast avg 622 ms, multi=off
+2026-12-08 17:52:42.909 INFO DriveService: rounds: avg 1076 ms, fast avg 620 ms, multi=off
+2026-12-08 17:54:33.286 INFO DriveService: rounds: avg 1103 ms, fast avg 623 ms, multi=off
+2026-12-08 17:56:22.723 INFO DriveService: rounds: avg 1094 ms, fast avg 624 ms, multi=off
+2026-12-08 17:58:11.030 INFO DriveService: rounds: avg 1083 ms, fast avg 623 ms, multi=off
+2026-12-08 18:00:01.167 INFO DriveService: rounds: avg 1101 ms, fast avg 621 ms, multi=off
+2026-12-08 18:01:49.487 INFO DriveService: rounds: avg 1083 ms, fast avg 622 ms, multi=off
+2026-12-08 18:03:38.430 INFO DriveService: rounds: avg 1089 ms, fast avg 620 ms, multi=off
+2026-12-08 18:05:27.564 INFO DriveService: rounds: avg 1091 ms, fast avg 620 ms, multi=off
+2026-12-08 18:07:16.955 INFO DriveService: rounds: avg 1093 ms, fast avg 622 ms, multi=off
+2026-12-08 18:09:07.006 INFO DriveService: rounds: avg 1100 ms, fast avg 628 ms, multi=off
+2026-12-08 18:10:56.298 INFO DriveService: rounds: avg 1092 ms, fast avg 621 ms, multi=off
+2026-12-08 18:12:45.793 INFO DriveService: rounds: avg 1094 ms, fast avg 622 ms, multi=off
+2026-12-08 18:14:34.029 INFO DriveService: rounds: avg 1082 ms, fast avg 623 ms, multi=off
+2026-12-08 18:16:24.763 INFO DriveService: rounds: avg 1107 ms, fast avg 624 ms, multi=off
+2026-12-08 18:18:12.640 INFO DriveService: rounds: avg 1078 ms, fast avg 620 ms, multi=off
+2026-12-08 18:20:01.888 INFO DriveService: rounds: avg 1092 ms, fast avg 622 ms, multi=off
+2026-12-08 18:21:52.065 INFO DriveService: rounds: avg 1101 ms, fast avg 622 ms, multi=off
+2026-12-08 18:23:39.950 INFO DriveService: rounds: avg 1078 ms, fast avg 620 ms, multi=off
+2026-12-08 18:25:26.983 INFO DriveService: Trip saved: 24.842843611111114 km
+2026-12-08 18:25:30.186 INFO DriveService: rounds: avg 1102 ms, fast avg 641 ms, multi=off
+2026-12-08 18:25:33.174 INFO Sync: Synced trip 1796730540389

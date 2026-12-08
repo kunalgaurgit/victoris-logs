@@ -1,9 +1,9 @@
 {
   "auto_detect_vehicle": true,
   "auto_start_android_auto": true,
-  "car_odo_VICTORIS": 9805,
-  "car_odo_t_VICTORIS": 1796723582038,
-  "cng_last_bar_VICTORIS": 106.2,
+  "car_odo_VICTORIS": 9858,
+  "car_odo_t_VICTORIS": 1796734495019,
+  "cng_last_bar_VICTORIS": 71.95,
   "cng_runouts_VICTORIS": "1793027159565,1793072331860,1793187549971,1793198766925,1796717386611",
   "cruise_allow_3rd": true,
   "cruise_enabled": true,

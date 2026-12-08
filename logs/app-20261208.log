@@ -1,0 +1,10 @@
+2026-12-08 11:16:30.788 INFO DriveService: Connected to OBD, timing suffix
+2026-12-08 11:16:30.791 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-08 11:16:33.412 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff10a01097109d109a10a01097109d109affffff280b4affffff001e593dff0cff0017ffffffffffffffffff0002ff3d00db00beff07493553ffffff08fb0dd435530319ffffffffffffb4930572ffffffff3157313730303035ffffffffff00ff058fff0032030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9745.0
+2026-12-08 11:16:38.745 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-08 11:18:28.704 INFO DriveService: rounds: avg 1152 ms, fast avg 656 ms, multi=off
+2026-12-08 11:20:19.963 INFO DriveService: rounds: avg 1112 ms, fast avg 625 ms, multi=off
+2026-12-08 11:22:09.544 INFO DriveService: rounds: avg 1095 ms, fast avg 622 ms, multi=off
+2026-12-08 11:23:59.912 INFO DriveService: rounds: avg 1103 ms, fast avg 628 ms, multi=off
+2026-12-08 11:24:33.039 INFO DriveService: Trip saved: 2.641106666666666 km
+2026-12-08 11:24:38.620 INFO Sync: Synced trip 1796708788296

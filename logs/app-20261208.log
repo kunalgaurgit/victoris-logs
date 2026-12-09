@@ -271,3 +271,6 @@ kotlinx.coroutines.JobCancellationException: StandaloneCoroutine was cancelled; 
 2026-12-08 18:25:26.983 INFO DriveService: Trip saved: 24.842843611111114 km
 2026-12-08 18:25:30.186 INFO DriveService: rounds: avg 1102 ms, fast avg 641 ms, multi=off
 2026-12-08 18:25:33.174 INFO Sync: Synced trip 1796730540389
+2026-12-08 18:27:25.913 INFO DriveService: rounds: avg 1157 ms, fast avg 694 ms, multi=off
+2026-12-08 18:29:38.201 INFO DriveService: rounds: avg 1322 ms, fast avg 847 ms, multi=off
+2026-12-08 18:31:39.073 INFO DriveService: rounds: avg 1208 ms, fast avg 766 ms, multi=off

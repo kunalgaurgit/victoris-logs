@@ -1,0 +1,41 @@
+2026-12-09 15:40:03.557 ERROR DriveService: Connection failed, reconnecting
+java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invokeSuspend(SppTransport.kt:41)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invoke(SppTransport.kt:8)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invoke(SppTransport.kt:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:42)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:164)
+	at kotlinx.coroutines.BuildersKt.withContext(dex-id-3aa8ae8ef9c99bb681c398dd41d5275a314b0c57-45659:1)
+	at com.victoris.ledger.obd.SppTransport.connect(SppTransport.kt:27)
+	at com.victoris.ledger.obd.DriveService.connectTransport(DriveService.kt:1010)
+	at com.victoris.ledger.obd.DriveService.runDriveLoop(DriveService.kt:447)
+	at com.victoris.ledger.obd.DriveService.access$runDriveLoop(DriveService.kt:113)
+	at com.victoris.ledger.obd.DriveService$runDriveLoop$1.invokeSuspend(DriveService.kt:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:113)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:589)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:823)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
+Caused by: java.io.IOException
+	at android.bluetooth.BluetoothDevice.createRfcommSocket(BluetoothDevice.java:3610)
+	... 20 more
+
+2026-12-09 15:44:01.511 INFO DriveService: Connected to OBD, timing ATAT1 ATST32
+2026-12-09 15:44:01.523 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-09 15:44:19.859 INFO ExtLevels: probe: 7E0 22F42F=ERR: Timeout waiting for respo; 7E0 22002F=ERR: Timeout waiting for respo; 7C0 221022=ERR: Timeout waiting for respo; 720 2261B1=ERR: Timeout waiting for respo; 700 22113C=ERR: Timeout waiting for respo; 700 2211C4=ERR: Timeout waiting for respo; 700 221F6D=ERR: Timeout waiting for respo; 700 2210CD=ERR: Timeout waiting for respo; 7E0 22F4A6=ERR: Timeout waiting for respo; 720 22DD01=ERR: Timeout waiting for respo; 7E6 2100=ERR: Timeout waiting for respo; PID31=none
+2026-12-09 15:44:37.989 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-09 15:44:53.117 INFO DriveService: Connected to OBD, timing suffix
+2026-12-09 15:44:53.118 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-09 15:44:55.714 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2211; 7E0 22002F=7E8037F2211; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2211; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff172015931583ffff1a1318871877ffffffffff4c1472ffffff2c35824eff18ff0002ffffffffffffffffff0002ff5200eb00b4ff0843364affffff09980a30364a033f0a400a40000076e1032cffffffff3156344130303035ffffffffff00ff0587770073030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=2247.0
+2026-12-09 15:45:00.976 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-09 15:46:50.936 INFO DriveService: rounds: avg 1152 ms, fast avg 645 ms, multi=off
+2026-12-09 15:48:24.152 INFO DriveService: Vehicle detected: WAGONR (median 26.80)
+2026-12-09 15:48:40.975 INFO DriveService: rounds: avg 1100 ms, fast avg 625 ms, multi=off
+2026-12-09 15:50:31.589 INFO DriveService: rounds: avg 1106 ms, fast avg 634 ms, multi=off
+2026-12-09 15:52:22.560 INFO DriveService: rounds: avg 1109 ms, fast avg 634 ms, multi=off
+2026-12-09 15:53:45.293 INFO DriveService: Trip saved: 2.3259213888888874 km
+2026-12-09 15:53:51.094 INFO Sync: Synced trip 1796811291802

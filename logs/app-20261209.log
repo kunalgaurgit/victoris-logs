@@ -40,3 +40,9 @@ Caused by: java.io.IOException
 2026-12-09 15:53:45.293 INFO DriveService: Trip saved: 2.3259213888888874 km
 2026-12-09 15:53:51.094 INFO Sync: Synced trip 1796811291802
 2026-12-09 15:54:11.568 INFO DriveService: rounds: avg 1090 ms, fast avg 652 ms, multi=off
+2026-12-09 15:55:58.214 INFO DriveService: rounds: avg 1066 ms, fast avg 686 ms, multi=off
+2026-12-09 15:56:43.153 INFO DriveService: CNG fill detected: 39.85 -> 147.85 bar
+2026-12-09 15:57:48.394 INFO DriveService: rounds: avg 1101 ms, fast avg 640 ms, multi=off
+2026-12-09 15:59:39.420 INFO DriveService: rounds: avg 1110 ms, fast avg 629 ms, multi=off
+2026-12-09 16:00:41.225 INFO DriveService: Trip saved: 0.513790277777778 km
+2026-12-09 16:00:47.527 INFO Sync: Synced trip 1796811825279

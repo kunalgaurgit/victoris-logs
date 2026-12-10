@@ -245,3 +245,4 @@ java.io.IOException: Broken pipe
 2026-12-10 21:55:03.053 INFO DriveService: ECU silent, re-init: ecu=silent
 2026-12-10 21:55:06.002 INFO DriveService: Trip saved: 2.4196344444444433 km
 2026-12-10 21:55:13.898 INFO Sync: Synced trip 1796919470586
+2026-12-10 21:55:17.438 INFO DriveService: ECU silent, re-init: ecu=silent

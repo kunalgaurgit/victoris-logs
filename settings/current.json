@@ -2,11 +2,12 @@
   "auto_detect_vehicle": true,
   "auto_start_android_auto": true,
   "car_odo_VICTORIS": 2259,
-  "car_odo_WAGONR": 2391,
+  "car_odo_WAGONR": 2405,
   "car_odo_t_VICTORIS": 1796811477616,
-  "car_odo_t_WAGONR": 1796903898408,
+  "car_odo_t_WAGONR": 1796905730551,
+  "cng_capacity_kg_wagonr": "8.0",
   "cng_last_bar_VICTORIS": 41.05,
-  "cng_last_bar_WAGONR": 68.65,
+  "cng_last_bar_WAGONR": 62.05,
   "cng_runouts_VICTORIS": "1793027159565,1793072331860,1793187549971,1793198766925,1796717386611",
   "cruise_allow_3rd": true,
   "cruise_enabled": true,
@@ -22,7 +23,7 @@
   "hud_map": false,
   "idle_alert_enabled": false,
   "idle_alert_seconds": 300,
-  "lug_alarm_enabled": false,
+  "lug_alarm_enabled": true,
   "multipid_00:10:CC:4F:36:03": true,
   "pedal_alert_enabled": true,
   "pedal_alert_pct": 45,
@@ -34,5 +35,5 @@
   "selected_vehicle": "WAGONR",
   "speed_alert_enabled": true,
   "speed_alert_kmh": 50,
-  "trip_summary_voice": false
+  "trip_summary_voice": true
 }

@@ -82,3 +82,53 @@ java.io.IOException: Broken pipe
 2026-12-10 17:32:29.714 INFO DriveService: rounds: avg 1079 ms, fast avg 636 ms, multi=off
 2026-12-10 17:34:17.347 INFO DriveService: rounds: avg 1076 ms, fast avg 640 ms, multi=off
 2026-12-10 17:36:05.271 INFO DriveService: rounds: avg 1079 ms, fast avg 628 ms, multi=off
+2026-12-10 17:37:53.957 INFO DriveService: rounds: avg 1086 ms, fast avg 638 ms, multi=off
+2026-12-10 17:39:41.894 INFO DriveService: rounds: avg 1079 ms, fast avg 630 ms, multi=off
+2026-12-10 17:41:30.000 INFO DriveService: rounds: avg 1081 ms, fast avg 632 ms, multi=off
+2026-12-10 17:43:17.490 INFO DriveService: rounds: avg 1074 ms, fast avg 633 ms, multi=off
+2026-12-10 17:45:05.638 INFO DriveService: rounds: avg 1081 ms, fast avg 635 ms, multi=off
+2026-12-10 17:46:57.689 INFO DriveService: rounds: avg 1120 ms, fast avg 655 ms, multi=off
+2026-12-10 17:48:45.192 INFO DriveService: rounds: avg 1074 ms, fast avg 633 ms, multi=off
+2026-12-10 17:50:32.689 INFO DriveService: rounds: avg 1074 ms, fast avg 630 ms, multi=off
+2026-12-10 17:52:21.333 INFO DriveService: rounds: avg 1086 ms, fast avg 634 ms, multi=off
+2026-12-10 17:53:48.018 INFO Update: APK 88 downloaded: 14.4 MB in 3.7 s (3.87 MB/s)
+2026-12-10 17:54:46.187 INFO DriveService: Connected to OBD, timing suffix
+2026-12-10 17:54:46.199 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-10 17:54:48.870 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2211; 7E0 22002F=7E8037F2211; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2211; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff0edd0ef70ed0ffff11cd11e711baffffffffff2b19e1ffffff1f1d824fff13ff0002ffffffffffffffffff0002ff6300d100b3ff12c3359cffffff08a60768359c04e30a3b0a3c000076e10336ffffffff3156344130303035ffffffffff00ff0587770073030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=2404.0
+2026-12-10 17:54:54.128 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-10 17:56:45.116 INFO DriveService: rounds: avg 1162 ms, fast avg 661 ms, multi=off
+2026-12-10 17:58:37.319 INFO DriveService: rounds: avg 1122 ms, fast avg 639 ms, multi=off
+2026-12-10 17:59:31.652 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 17:59:32.695 INFO DriveService: Trip saved: 1.2162661111111117 km
+2026-12-10 17:59:39.391 INFO Sync: Synced trip 1796905484974
+2026-12-10 17:59:39.830 ERROR DriveService: Loop error, reconnecting
+java.io.IOException: Broken pipe
+	at android.net.LocalSocketImpl.writeba_native(Native Method)
+	at android.net.LocalSocketImpl.-$$Nest$mwriteba_native(LocalSocketImpl.java:0)
+	at android.net.LocalSocketImpl$SocketOutputStream.write(LocalSocketImpl.java:144)
+	at android.bluetooth.BluetoothSocket.write(BluetoothSocket.java:1142)
+	at android.bluetooth.BluetoothOutputStream.write(BluetoothOutputStream.java:77)
+	at java.io.OutputStream.write(OutputStream.java:127)
+	at com.victoris.ledger.obd.SppTransport$write$2.invokeSuspend(SppTransport.kt:69)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:8)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:42)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:164)
+	at kotlinx.coroutines.BuildersKt.withContext(dex-id-7242c70fbe28da6af71b43668f656f905595d356-45715:1)
+	at com.victoris.ledger.obd.SppTransport.write(SppTransport.kt:68)
+	at com.victoris.ledger.obd.Elm327.command(Elm327.kt:53)
+	at com.victoris.ledger.obd.Elm327.readPid(Elm327.kt:196)
+	at com.victoris.ledger.obd.Elm327.readPid$default(Elm327.kt:195)
+	at com.victoris.ledger.obd.DriveService.safeReadPid(DriveService.kt:1197)
+	at com.victoris.ledger.obd.DriveService.runDriveLoop(DriveService.kt:543)
+	at com.victoris.ledger.obd.DriveService.access$runDriveLoop(DriveService.kt:113)
+	at com.victoris.ledger.obd.DriveService$runDriveLoop$1.invokeSuspend(DriveService.kt:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:113)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:589)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:823)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
+

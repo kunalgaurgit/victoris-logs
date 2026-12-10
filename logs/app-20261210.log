@@ -179,3 +179,6 @@ Caused by: java.io.IOException
 2026-12-10 21:05:26.546 INFO Sync: Synced trip 1796916140185
 2026-12-10 21:05:43.989 INFO DriveService: ECU silent, re-init: ecu=silent
 2026-12-10 21:05:58.435 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 21:06:13.353 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 21:06:27.150 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 21:06:41.322 INFO DriveService: ECU silent, re-init: ecu=silent

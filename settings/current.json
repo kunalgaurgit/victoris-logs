@@ -17,7 +17,7 @@
   "eco_threshold_petrol": "20.0",
   "eco_threshold_wagonr_cng": "25.0",
   "eco_threshold_wagonr_petrol": "20.0",
-  "gear_voice_enabled": true,
+  "gear_voice_enabled": false,
   "hud_dim_pct": 65,
   "hud_light_step_ms": 79,
   "hud_map": false,
@@ -35,5 +35,5 @@
   "selected_vehicle": "WAGONR",
   "speed_alert_enabled": true,
   "speed_alert_kmh": 50,
-  "trip_summary_voice": true
+  "trip_summary_voice": false
 }

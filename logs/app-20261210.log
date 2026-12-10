@@ -132,3 +132,48 @@ java.io.IOException: Broken pipe
 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
 
+2026-12-10 18:02:12.158 INFO DriveService: Reconnected to OBD in loop
+2026-12-10 18:02:36.668 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 18:02:58.629 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 18:03:21.545 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 18:03:59.872 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 20:52:20.199 ERROR DriveService: Connection failed, reconnecting
+java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invokeSuspend(SppTransport.kt:41)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invoke(SppTransport.kt:8)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invoke(SppTransport.kt:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:42)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:164)
+	at kotlinx.coroutines.BuildersKt.withContext(dex-id-7242c70fbe28da6af71b43668f656f905595d356-45715:1)
+	at com.victoris.ledger.obd.SppTransport.connect(SppTransport.kt:27)
+	at com.victoris.ledger.obd.DriveService.connectTransport(DriveService.kt:1012)
+	at com.victoris.ledger.obd.DriveService.runDriveLoop(DriveService.kt:448)
+	at com.victoris.ledger.obd.DriveService.access$runDriveLoop(DriveService.kt:113)
+	at com.victoris.ledger.obd.DriveService$runDriveLoop$1.invokeSuspend(DriveService.kt:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:113)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:589)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:823)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
+Caused by: java.io.IOException
+	at android.bluetooth.BluetoothDevice.createRfcommSocket(BluetoothDevice.java:3610)
+	... 20 more
+
+2026-12-10 20:52:28.275 INFO DriveService: Reconnected to OBD
+2026-12-10 20:52:28.276 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-10 20:52:35.036 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2211; 7E0 22002F=7E8037F2211; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2211; 720 22DD01=NO DATA; 7E6 2100=ERR: Timeout waiting for respo; PID31=2405.0
+2026-12-10 20:52:40.300 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-10 20:52:59.315 INFO ExtLevels: 2100 answered on retry
+2026-12-10 20:55:01.131 INFO DriveService: rounds: avg 1460 ms, fast avg 819 ms, multi=off
+2026-12-10 20:57:08.477 INFO DriveService: rounds: avg 1273 ms, fast avg 715 ms, multi=off
+2026-12-10 20:58:58.813 INFO DriveService: rounds: avg 1103 ms, fast avg 628 ms, multi=off
+2026-12-10 21:00:48.739 INFO DriveService: rounds: avg 1099 ms, fast avg 617 ms, multi=off
+2026-12-10 21:02:56.405 INFO DriveService: rounds: avg 1276 ms, fast avg 721 ms, multi=off
+2026-12-10 21:04:46.335 INFO DriveService: rounds: avg 1099 ms, fast avg 623 ms, multi=off
+2026-12-10 21:05:19.471 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-10 21:05:20.077 INFO DriveService: Trip saved: 3.443475277777778 km
+2026-12-10 21:05:26.546 INFO Sync: Synced trip 1796916140185

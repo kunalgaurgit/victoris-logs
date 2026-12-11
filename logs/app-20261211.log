@@ -226,3 +226,4 @@ com.victoris.ledger.sync.GitHubUploader$UploadException: HTTP 409: {"message":"i
 2026-12-11 09:47:09.784 INFO DriveService: ECU silent, re-init: ecu=silent
 2026-12-11 09:47:12.988 INFO DriveService: Trip saved: 5.928182222222226 km
 2026-12-11 09:47:18.271 INFO Sync: Synced trip 1796961820693
+2026-12-11 09:47:24.962 INFO DriveService: ECU silent, re-init: ecu=silent

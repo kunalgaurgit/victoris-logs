@@ -166,3 +166,63 @@ com.victoris.ledger.sync.GitHubUploader$UploadException: HTTP 409: {"message":"i
 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
 
 2026-12-11 08:43:54.456 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 08:45:36.579 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 08:47:18.696 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 08:53:17.159 INFO Nav: Maps step: - | Starting navigation… | STRAIGHT | -
+2026-12-11 08:53:18.285 INFO Nav: Maps step: - | Head northwest on Janpath Rd | STRAIGHT | -
+2026-12-11 08:53:19.374 INFO Nav: Maps step: 2.1 km | Use the left lane to turn left onto Gejha Rd/Vishwakarma Rd | LEFT | -
+2026-12-11 08:53:22.846 INFO Nav: Maps step: - | Make a U-turn | U_TURN | -
+2026-12-11 08:53:26.829 INFO Nav: Maps step: 1.5 km | Use the left lane to turn left onto Gejha Rd/Vishwakarma Rd | LEFT | -
+2026-12-11 08:54:02.869 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 08:54:02.874 INFO Nav: Maps step: - | Janpath Rd | STRAIGHT | -
+2026-12-11 08:54:24.322 INFO Nav: Maps step: - | Fortune School Rd | STRAIGHT | -
+2026-12-11 08:56:27.041 INFO Nav: Maps step: - | Starting navigation… | STRAIGHT | -
+2026-12-11 08:56:28.241 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 08:56:39.839 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 09:02:17.482 INFO Nav: Maps step: - | Starting navigation… | STRAIGHT | -
+2026-12-11 09:02:18.621 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 09:02:23.807 INFO Nav: Maps step: - | Fortune School Rd | STRAIGHT | -
+2026-12-11 09:02:46.961 INFO Nav: Maps step: - | Head southwest on Fortune School Rd | STRAIGHT | -
+2026-12-11 09:02:46.983 INFO Nav: Maps step: 800 m | Make a U-turn | U_TURN | -
+2026-12-11 09:04:35.747 INFO Nav: Maps step: 80 m | Turn left onto Noida Expressway Service Rd | LEFT | -
+2026-12-11 09:04:46.828 INFO Nav: Maps step: 950 m | Turn left onto Link Rd | LEFT | -
+2026-12-11 09:06:24.867 INFO Nav: Maps step: 1.3 km | Turn right onto the ramp to Noida-Greater Noida Expy | KEEP_RIGHT | -
+2026-12-11 09:09:34.861 INFO Nav: Maps step: 4.6 km | Continue straight onto Dadri Main Rd/Noida-Greater Noida Expy | STRAIGHT | -
+2026-12-11 09:20:13.846 INFO Nav: Maps step: 1.1 km | Keep right to continue on Dadri Main Rd | KEEP_RIGHT | -
+2026-12-11 09:23:53.827 INFO Nav: Maps step: 2.1 km | Keep right to take the flyover | KEEP_RIGHT | -
+2026-12-11 09:29:55.806 INFO Nav: Maps step: 1.5 km | Take the exit | STRAIGHT | -
+2026-12-11 09:31:47.849 INFO Nav: Maps step: 550 m | Keep left | KEEP_LEFT | -
+2026-12-11 09:32:33.840 INFO Nav: Maps step: 350 m | Slight left | SLIGHT_LEFT | -
+2026-12-11 09:33:03.889 INFO Nav: Maps step: 500 m | At the roundabout, take the 4th exit | ROUNDABOUT_3 | -
+2026-12-11 09:33:42.349 INFO DriveService: Connected to OBD, timing suffix
+2026-12-11 09:33:42.362 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-11 09:33:45.934 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff13501363136313601350136313631360ffffff2d128effffff28257f4aff13ff0017ffffffffffffffffff0002ff6000d900b5ff080535ceffffff08ed07db35ce0334ffffffffffffb493057cffffffff3157313730303035ffffffffff00ff058fff0032030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9887.0
+2026-12-11 09:33:47.875 INFO Nav: Maps step: 300 m | Exit the roundabout | ROUNDABOUT_2 | -
+2026-12-11 09:33:51.250 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-11 09:34:24.432 INFO Nav: Maps step: 1.2 km | Continue straight (signs for Ghaziabad) | STRAIGHT | -
+2026-12-11 09:35:52.262 INFO DriveService: rounds: avg 1263 ms, fast avg 707 ms, multi=off
+2026-12-11 09:36:10.874 INFO Nav: Maps step: 300 m | Keep right to take the flyover | KEEP_RIGHT | -
+2026-12-11 09:37:31.864 INFO Nav: Maps step: 1.5 km | Keep left | KEEP_LEFT | -
+2026-12-11 09:37:42.313 INFO DriveService: rounds: avg 1100 ms, fast avg 632 ms, multi=off
+2026-12-11 09:39:34.148 INFO DriveService: rounds: avg 1118 ms, fast avg 636 ms, multi=off
+2026-12-11 09:39:44.868 INFO Nav: Maps step: 1.3 km | At the roundabout, take the 2nd exit | ROUNDABOUT_2 | -
+2026-12-11 09:40:39.888 INFO Nav: Maps step: 1.1 km | Turn left toward Gopal Gali | LEFT | -
+2026-12-11 09:41:17.869 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 09:41:18.337 INFO Nav: Maps step: - | Head toward Rahul Coaching Center Rd | STRAIGHT | -
+2026-12-11 09:41:18.834 INFO Nav: Maps step: 280 m | At the roundabout, take the 2nd exit | ROUNDABOUT_2 | -
+2026-12-11 09:41:27.425 INFO DriveService: rounds: avg 1132 ms, fast avg 633 ms, multi=off
+2026-12-11 09:41:51.860 INFO Nav: Maps step: 60 m | Exit the roundabout | ROUNDABOUT_2 | -
+2026-12-11 09:42:38.271 INFO Nav: Maps step: 300 m | Turn left | LEFT | -
+2026-12-11 09:43:18.330 INFO DriveService: rounds: avg 1109 ms, fast avg 635 ms, multi=off
+2026-12-11 09:44:22.866 INFO Nav: Maps step: 150 m | Turn right | RIGHT | -
+2026-12-11 09:45:09.378 INFO DriveService: rounds: avg 1110 ms, fast avg 632 ms, multi=off
+2026-12-11 09:45:50.128 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 09:45:50.663 INFO Nav: Maps step: - | Head north | STRAIGHT | -
+2026-12-11 09:45:51.480 INFO Nav: Maps step: 220 m | Skylark Apartments | STRAIGHT | -
+2026-12-11 09:46:22.493 INFO Nav: Maps step: - | Fortune School Rd | STRAIGHT | -
+2026-12-11 09:46:23.164 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 09:46:33.349 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 09:46:38.750 INFO DriveService: ECU silent, re-init: ecu=ok
+2026-12-11 09:47:09.784 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 09:47:12.988 INFO DriveService: Trip saved: 5.928182222222226 km
+2026-12-11 09:47:18.271 INFO Sync: Synced trip 1796961820693

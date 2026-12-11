@@ -1,0 +1,111 @@
+2026-12-11 07:55:35.754 ERROR DriveService: Connection failed, reconnecting
+com.victoris.ledger.obd.ObdTimeoutException: BLE connection failed or disconnected
+	at com.victoris.ledger.obd.BleTransport$gattCallback$1.onConnectionStateChange(BleTransport.kt:29)
+	at android.bluetooth.BluetoothGatt$1$4.run(BluetoothGatt.java:438)
+	at android.bluetooth.BluetoothGatt.runOrQueueCallback(BluetoothGatt.java:1163)
+	at android.bluetooth.BluetoothGatt.-$$Nest$mrunOrQueueCallback(BluetoothGatt.java:0)
+	at android.bluetooth.BluetoothGatt$1.onClientConnectionState(BluetoothGatt.java:432)
+	at android.bluetooth.IBluetoothGattCallback$Stub.onTransact(IBluetoothGattCallback.java:213)
+	at android.os.Binder.execTransactInternal(Binder.java:1433)
+	at android.os.Binder.execTransact(Binder.java:1372)
+
+2026-12-11 07:55:56.538 INFO DriveService: Reconnected to OBD
+2026-12-11 07:55:56.546 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-11 07:55:59.222 INFO ExtLevels: probe: 7E0 22F42F=OK; 7E0 22002F=OK; 7C0 221022=OK; 720 2261B1=OK; 700 22113C=OK; 700 2211C4=OK; 700 221F6D=OK; 700 2210CD=OK; 7E0 22F4A6=; 720 22DD01=OK; 7E6 2100=OK; PID31=none
+2026-12-11 07:56:01.033 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-11 07:56:17.415 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 07:56:41.066 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 07:56:41.079 ERROR DriveService: Loop error, reconnecting
+java.io.IOException: Broken pipe
+	at android.net.LocalSocketImpl.writeba_native(Native Method)
+	at android.net.LocalSocketImpl.-$$Nest$mwriteba_native(LocalSocketImpl.java:0)
+	at android.net.LocalSocketImpl$SocketOutputStream.write(LocalSocketImpl.java:144)
+	at android.bluetooth.BluetoothSocket.write(BluetoothSocket.java:1142)
+	at android.bluetooth.BluetoothOutputStream.write(BluetoothOutputStream.java:77)
+	at java.io.OutputStream.write(OutputStream.java:127)
+	at com.victoris.ledger.obd.SppTransport$write$2.invokeSuspend(SppTransport.kt:69)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:8)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:42)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:164)
+	at kotlinx.coroutines.BuildersKt.withContext(dex-id-7242c70fbe28da6af71b43668f656f905595d356-45715:1)
+	at com.victoris.ledger.obd.SppTransport.write(SppTransport.kt:68)
+	at com.victoris.ledger.obd.Elm327.command(Elm327.kt:53)
+	at com.victoris.ledger.obd.Elm327.readPid(Elm327.kt:196)
+	at com.victoris.ledger.obd.Elm327.readPid$default(Elm327.kt:195)
+	at com.victoris.ledger.obd.DriveService.safeReadPid(DriveService.kt:1197)
+	at com.victoris.ledger.obd.DriveService.readOneExtra(DriveService.kt:1054)
+	at com.victoris.ledger.obd.DriveService.runDriveLoop(DriveService.kt:636)
+	at com.victoris.ledger.obd.DriveService.access$runDriveLoop(DriveService.kt:113)
+	at com.victoris.ledger.obd.DriveService$runDriveLoop$1.invokeSuspend(DriveService.kt:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.internal.ScopeCoroutine.afterResume(Scopes.kt:28)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:100)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:46)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:99)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:113)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:589)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:823)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
+
+2026-12-11 07:57:40.744 INFO DriveService: Reconnected to OBD in loop
+2026-12-11 07:57:42.726 INFO ExtLevels: 2100 answered on retry
+2026-12-11 07:59:43.395 INFO DriveService: rounds: avg 2241 ms, fast avg 1084 ms, multi=off
+2026-12-11 08:01:57.787 INFO DriveService: rounds: avg 1343 ms, fast avg 748 ms, multi=off
+2026-12-11 08:04:10.511 INFO DriveService: rounds: avg 1327 ms, fast avg 748 ms, multi=off
+2026-12-11 08:05:59.592 INFO DriveService: Vehicle detected: VICTORIS (median 25.71)
+2026-12-11 08:06:27.485 INFO DriveService: rounds: avg 1369 ms, fast avg 749 ms, multi=off
+2026-12-11 08:08:42.157 INFO DriveService: rounds: avg 1346 ms, fast avg 749 ms, multi=off
+2026-12-11 08:10:53.322 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 08:10:58.882 INFO DriveService: rounds: avg 1367 ms, fast avg 762 ms, multi=off
+2026-12-11 08:11:11.116 INFO Nav: Maps step: - | Head southeast on Noida Link Rd/Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:11:11.248 INFO Nav: Maps step: 850 m | Use the middle lane to turn slightly left onto Dadri Main Rd | SLIGHT_LEFT | -
+2026-12-11 08:11:11.349 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:13.268 INFO Nav: Maps step: - | Head southeast on Noida Link Rd/Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:11:13.979 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:15.390 INFO Nav: Maps step: - | Head southeast on Noida Link Rd/Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:11:18.124 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:19.648 INFO Nav: Maps step: - | Head southeast on Noida Link Rd/Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:11:21.657 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 08:11:21.711 INFO Nav: Maps step: - | Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:11:31.690 INFO Nav: Maps step: - | Head southeast on Noida Link Rd/Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:11:31.802 INFO Nav: Maps step: 450 m | Keep right to continue toward Mayur Vihar Flyover | KEEP_RIGHT | -
+2026-12-11 08:11:32.249 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:32.778 INFO Nav: Maps step: - | Head southeast on Noida Link Rd/Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:11:35.959 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:36.449 INFO Nav: Maps step: - | Head toward Sahakarita Marg | STRAIGHT | -
+2026-12-11 08:11:40.772 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:40.908 INFO Nav: Maps step: - | Head toward Sahakarita Marg | STRAIGHT | -
+2026-12-11 08:11:44.164 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:44.657 INFO Nav: Maps step: - | Head toward Sahakarita Marg | STRAIGHT | -
+2026-12-11 08:11:47.906 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:11:48.348 INFO Nav: Maps step: - | Head toward Sahakarita Marg | STRAIGHT | -
+2026-12-11 08:11:49.019 INFO Nav: Maps step: 200 m | Keep right to continue toward Mayur Vihar Flyover | KEEP_RIGHT | -
+2026-12-11 08:12:03.911 INFO Nav: Maps step: 5.1 km | Continue onto Noida-Greater Noida Expy | STRAIGHT | -
+2026-12-11 08:13:21.932 INFO DriveService: rounds: avg 1430 ms, fast avg 778 ms, multi=off
+2026-12-11 08:14:55.856 INFO Nav: Maps step: - | Pramukh Swami Maharaj Marg | STRAIGHT | -
+2026-12-11 08:14:56.175 INFO Nav: Maps step: - | Dadri Main Rd | STRAIGHT | -
+2026-12-11 08:15:37.828 INFO DriveService: rounds: avg 1358 ms, fast avg 755 ms, multi=off
+2026-12-11 08:15:49.692 INFO Nav: Maps step: - | Head toward Exit NH24 | STRAIGHT | -
+2026-12-11 08:15:49.695 INFO Nav: Maps step: 10 km | Take the exit | STRAIGHT | -
+2026-12-11 08:17:54.036 INFO DriveService: rounds: avg 1362 ms, fast avg 749 ms, multi=off
+2026-12-11 08:20:09.132 INFO DriveService: rounds: avg 1350 ms, fast avg 748 ms, multi=off
+2026-12-11 08:22:22.793 INFO DriveService: rounds: avg 1336 ms, fast avg 750 ms, multi=off
+2026-12-11 08:24:39.017 INFO DriveService: rounds: avg 1362 ms, fast avg 750 ms, multi=off
+2026-12-11 08:26:54.788 INFO DriveService: rounds: avg 1357 ms, fast avg 758 ms, multi=off
+2026-12-11 08:27:41.860 INFO Nav: Maps step: 1.1 km | Turn left toward शहीद मंगल पांडे मार्ग | LEFT | -
+2026-12-11 08:28:10.873 INFO Nav: Maps step: - | Turn right onto शहीद मंगल पांडे मार्ग | RIGHT | -
+2026-12-11 08:28:21.884 INFO Nav: Maps step: 1.7 km | Turn left | LEFT | -
+2026-12-11 08:29:10.544 INFO DriveService: rounds: avg 1357 ms, fast avg 749 ms, multi=off
+2026-12-11 08:31:25.142 INFO DriveService: rounds: avg 1345 ms, fast avg 750 ms, multi=off
+2026-12-11 08:31:52.851 INFO Nav: Maps step: 400 m | The Grent | STRAIGHT | -
+2026-12-11 08:32:27.980 INFO Nav: Maps step: - | at The Grent | STRAIGHT | -
+2026-12-11 08:32:33.314 INFO Nav: Maps step: - | Dadri Main Rd | STRAIGHT | -
+2026-12-11 08:32:34.203 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 08:32:56.559 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 08:33:06.277 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 08:33:06.336 INFO DriveService: Trip saved: 22.045070277777786 km
+2026-12-11 08:33:12.642 INFO Sync: Synced trip 1796955978237
+2026-12-11 08:33:17.044 INFO DriveService: ECU silent, re-init: ecu=ok

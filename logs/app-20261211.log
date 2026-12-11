@@ -109,3 +109,31 @@ java.io.IOException: Broken pipe
 2026-12-11 08:33:06.336 INFO DriveService: Trip saved: 22.045070277777786 km
 2026-12-11 08:33:12.642 INFO Sync: Synced trip 1796955978237
 2026-12-11 08:33:17.044 INFO DriveService: ECU silent, re-init: ecu=ok
+2026-12-11 08:33:43.305 INFO Nav: Maps step: - | Starting navigation… | STRAIGHT | -
+2026-12-11 08:33:44.656 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-11 08:34:03.150 INFO DriveService: rounds: avg 1580 ms, fast avg 966 ms, multi=off
+2026-12-11 08:34:06.456 INFO Nav: Maps step: - | Head northeast | STRAIGHT | -
+2026-12-11 08:34:06.478 INFO Nav: Maps step: 120 m | Turn left | LEFT | -
+2026-12-11 08:34:18.992 INFO Nav: Maps step: 200 m | Turn left onto शहीद भगत सिंह मार्ग | LEFT | -
+2026-12-11 08:34:35.330 INFO Nav: Maps step: 750 m | Turn right onto शहीद मंगल पांडे मार्ग | RIGHT | -
+2026-12-11 08:35:20.865 INFO Nav: Maps step: 2.2 km | Turn right onto Subhash Chandra Bose Marg | RIGHT | -
+2026-12-11 08:36:25.686 INFO DriveService: rounds: avg 1425 ms, fast avg 781 ms, multi=off
+2026-12-11 08:38:04.856 INFO Nav: Maps step: 400 m | Turn left onto Gejha Rd | LEFT | -
+2026-12-11 08:38:42.475 INFO DriveService: rounds: avg 1367 ms, fast avg 750 ms, multi=off
+2026-12-11 08:38:42.525 INFO Nav: Maps step: 350 m | Use the right 2 lanes to turn right onto Gejha Rd/Vishwakarma Rd | RIGHT | -
+2026-12-11 08:40:05.882 INFO Nav: Maps step: 850 m | Slight left onto Gejha Rd | SLIGHT_LEFT | -
+2026-12-11 08:40:59.111 INFO DriveService: rounds: avg 1366 ms, fast avg 754 ms, multi=off
+2026-12-11 08:41:00.898 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:41:01.265 INFO Nav: Maps step: - | Head northwest on Fortune School Rd/Janpath Rd | STRAIGHT | -
+2026-12-11 08:41:01.904 INFO Nav: Maps step: 500 m | Make a U-turn | U_TURN | -
+2026-12-11 08:41:33.891 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:41:34.242 INFO Nav: Maps step: - | Head northwest on Fortune School Rd/Janpath Rd | STRAIGHT | -
+2026-12-11 08:41:34.937 INFO Nav: Maps step: 270 m | Make a U-turn | U_TURN | -
+2026-12-11 08:41:59.909 INFO Nav: Maps step: 850 m | Use the left lane to turn left onto Gejha Rd/Vishwakarma Rd | LEFT | -
+2026-12-11 08:42:01.905 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-11 08:42:02.198 INFO Nav: Maps step: - | Head northwest on Janpath Rd | STRAIGHT | -
+2026-12-11 08:42:02.897 INFO Nav: Maps step: 600 m | Make a U-turn | U_TURN | -
+2026-12-11 08:42:29.221 INFO Nav: Maps step: 550 m | Make a U-turn | U_TURN | -
+2026-12-11 08:42:38.518 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-11 08:42:40.511 INFO DriveService: Trip saved: 5.871040277777782 km
+2026-12-11 08:42:46.378 INFO Sync: Synced trip 1796958186315

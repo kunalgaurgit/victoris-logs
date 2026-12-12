@@ -46,3 +46,101 @@ Caused by: java.io.IOException
 2026-12-12 07:55:26.756 INFO DriveService: rounds: avg 1235 ms, fast avg 702 ms, multi=off
 2026-12-12 07:57:06.284 INFO DriveService: Trip saved: 13.88678111111111 km
 2026-12-12 07:57:12.806 INFO Sync: Synced trip 1797041046620
+2026-12-12 07:57:22.333 INFO DriveService: rounds: avg 1155 ms, fast avg 661 ms, multi=off
+2026-12-12 07:59:11.571 INFO DriveService: rounds: avg 1092 ms, fast avg 636 ms, multi=off
+2026-12-12 08:01:04.917 INFO DriveService: rounds: avg 1133 ms, fast avg 658 ms, multi=off
+2026-12-12 08:03:04.719 INFO DriveService: rounds: avg 1197 ms, fast avg 709 ms, multi=off
+2026-12-12 08:04:53.908 INFO DriveService: rounds: avg 1091 ms, fast avg 635 ms, multi=off
+2026-12-12 08:59:31.731 INFO Nav: Maps step: - | Starting navigation… | STRAIGHT | -
+2026-12-12 08:59:32.245 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-12 08:59:47.975 INFO Nav: Maps step: - | Janpath Rd | STRAIGHT | -
+2026-12-12 09:05:47.999 INFO Nav: Maps step: - | Starting navigation… | STRAIGHT | -
+2026-12-12 09:05:48.236 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-12 09:05:55.091 INFO Nav: Maps step: - | Fortune School Rd | STRAIGHT | -
+2026-12-12 09:06:06.511 INFO DriveService: Connected to OBD, timing suffix
+2026-12-12 09:06:06.522 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-12 09:06:12.168 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff1753173a174a172d0000000000000000ffffff721482ffffff2151824fff26ff0018ffffffffffffffffff0100ff5800ff00aeff053635e5ffffff0a5d093b35e502c7ffffffffffffb4930580ffffffff3157313730303035ffffffffff00ff0540ff0010030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9918.0
+2026-12-12 09:06:18.945 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-12 09:06:41.367 INFO Nav: Maps step: - | Head toward Noida Expressway Service Rd | STRAIGHT | -
+2026-12-12 09:06:41.422 INFO Nav: Maps step: 550 m | Use the middle lane to turn left | LEFT | -
+2026-12-12 09:07:40.052 INFO Nav: Maps step: 400 m | Slight left | SLIGHT_LEFT | -
+2026-12-12 09:08:16.559 INFO DriveService: rounds: avg 1243 ms, fast avg 696 ms, multi=off
+2026-12-12 09:08:24.679 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-12 09:08:25.122 INFO Nav: Maps step: - | Head east | STRAIGHT | -
+2026-12-12 09:08:25.986 INFO Nav: Maps step: - | Turn right | RIGHT | -
+2026-12-12 09:08:33.023 INFO Nav: Maps step: - | Rerouting... | STRAIGHT | -
+2026-12-12 09:08:33.489 INFO Nav: Maps step: - | Head toward Fortune School Rd | STRAIGHT | -
+2026-12-12 09:08:33.672 INFO Nav: Maps step: 400 m | Use the right lane to turn left onto Fortune School Rd | RIGHT | -
+2026-12-12 09:09:15.980 INFO Nav: Maps step: 50 m | Make a U-turn | U_TURN | -
+2026-12-12 09:09:22.779 INFO Nav: Maps step: 80 m | Turn left onto Noida Expressway Service Rd | LEFT | -
+2026-12-12 09:09:33.002 INFO Nav: Maps step: 950 m | Turn left onto Link Rd | LEFT | -
+2026-12-12 09:10:07.576 INFO DriveService: rounds: avg 1110 ms, fast avg 633 ms, multi=off
+2026-12-12 09:11:11.040 INFO Nav: Maps step: 1.3 km | Turn right onto the ramp to Noida-Greater Noida Expy | KEEP_RIGHT | -
+2026-12-12 09:11:59.258 INFO DriveService: rounds: avg 1116 ms, fast avg 636 ms, multi=off
+2026-12-12 09:13:24.321 INFO Nav: Maps step: 4.6 km | Continue straight onto Dadri Main Rd/Noida-Greater Noida Expy | STRAIGHT | -
+2026-12-12 09:13:52.319 INFO DriveService: rounds: avg 1130 ms, fast avg 634 ms, multi=off
+2026-12-12 09:15:42.203 INFO DriveService: rounds: avg 1098 ms, fast avg 633 ms, multi=off
+2026-12-12 09:17:33.050 INFO DriveService: rounds: avg 1108 ms, fast avg 626 ms, multi=off
+2026-12-12 09:18:23.005 INFO Nav: Maps step: 1.1 km | Keep right to continue on Dadri Main Rd | KEEP_RIGHT | -
+2026-12-12 09:19:25.615 INFO DriveService: rounds: avg 1125 ms, fast avg 634 ms, multi=off
+2026-12-12 09:19:35.983 INFO Nav: Maps step: 2.1 km | Keep right to take the flyover | KEEP_RIGHT | -
+2026-12-12 09:21:15.733 INFO DriveService: rounds: avg 1101 ms, fast avg 635 ms, multi=off
+2026-12-12 09:23:08.519 INFO DriveService: rounds: avg 1127 ms, fast avg 638 ms, multi=off
+2026-12-12 09:24:41.091 INFO Nav: Maps step: 1.5 km | Take the exit | STRAIGHT | -
+2026-12-12 09:25:00.623 INFO DriveService: rounds: avg 1121 ms, fast avg 633 ms, multi=off
+2026-12-12 09:26:26.986 INFO Nav: Maps step: 550 m | Keep left | KEEP_LEFT | -
+2026-12-12 09:26:50.926 INFO DriveService: rounds: avg 1103 ms, fast avg 635 ms, multi=off
+2026-12-12 09:27:14.016 INFO Nav: Maps step: 350 m | Slight left | SLIGHT_LEFT | -
+2026-12-12 09:27:37.013 INFO Nav: Maps step: 500 m | At the roundabout, take the 4th exit | ROUNDABOUT_3 | -
+2026-12-12 09:28:12.022 INFO Nav: Maps step: 290 m | Exit the roundabout | ROUNDABOUT_2 | -
+2026-12-12 09:28:41.069 INFO Nav: Maps step: 1.2 km | Continue straight (signs for Ghaziabad) | STRAIGHT | -
+2026-12-12 09:28:43.275 INFO DriveService: rounds: avg 1123 ms, fast avg 635 ms, multi=off
+2026-12-12 09:30:03.802 INFO Nav: Maps step: 300 m | Keep right to take the flyover | KEEP_RIGHT | -
+2026-12-12 09:30:36.261 INFO DriveService: rounds: avg 1129 ms, fast avg 639 ms, multi=off
+2026-12-12 09:30:58.373 INFO Nav: Maps step: - | Fortune School Rd | STRAIGHT | -
+2026-12-12 09:30:59.280 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-12 09:32:26.599 INFO DriveService: rounds: avg 1103 ms, fast avg 636 ms, multi=off
+2026-12-12 09:34:05.993 INFO Nav: Maps step: - | Gurjar Samrat Mihir Bhoj Marg | STRAIGHT | -
+2026-12-12 09:34:16.991 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-12 09:34:17.930 INFO DriveService: rounds: avg 1113 ms, fast avg 629 ms, multi=off
+2026-12-12 09:36:10.408 INFO DriveService: rounds: avg 1124 ms, fast avg 636 ms, multi=off
+2026-12-12 09:38:01.754 INFO DriveService: rounds: avg 1113 ms, fast avg 634 ms, multi=off
+2026-12-12 09:39:02.577 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-12 09:39:15.244 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-12 09:39:16.299 INFO DriveService: Trip saved: 22.188530000000085 km
+2026-12-12 09:39:19.346 ERROR DriveService: Loop error, reconnecting
+java.io.IOException: Broken pipe
+	at android.net.LocalSocketImpl.writeba_native(Native Method)
+	at android.net.LocalSocketImpl.-$$Nest$mwriteba_native(LocalSocketImpl.java:0)
+	at android.net.LocalSocketImpl$SocketOutputStream.write(LocalSocketImpl.java:144)
+	at android.bluetooth.BluetoothSocket.write(BluetoothSocket.java:1142)
+	at android.bluetooth.BluetoothOutputStream.write(BluetoothOutputStream.java:77)
+	at java.io.OutputStream.write(OutputStream.java:127)
+	at com.victoris.ledger.obd.SppTransport$write$2.invokeSuspend(SppTransport.kt:69)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:8)
+	at com.victoris.ledger.obd.SppTransport$write$2.invoke(SppTransport.kt:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:42)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:164)
+	at kotlinx.coroutines.BuildersKt.withContext(dex-id-7242c70fbe28da6af71b43668f656f905595d356-45715:1)
+	at com.victoris.ledger.obd.SppTransport.write(SppTransport.kt:68)
+	at com.victoris.ledger.obd.Elm327.command(Elm327.kt:53)
+	at com.victoris.ledger.obd.Elm327.readPid(Elm327.kt:196)
+	at com.victoris.ledger.obd.Elm327.readPid$default(Elm327.kt:195)
+	at com.victoris.ledger.obd.DriveService.safeReadPid(DriveService.kt:1197)
+	at com.victoris.ledger.obd.DriveService.runDriveLoop(DriveService.kt:545)
+	at com.victoris.ledger.obd.DriveService.access$runDriveLoop(DriveService.kt:113)
+	at com.victoris.ledger.obd.DriveService$runDriveLoop$1.invokeSuspend(DriveService.kt:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.internal.ScopeCoroutine.afterResume(Scopes.kt:28)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:100)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:46)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:99)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:113)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:589)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:823)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
+
+2026-12-12 09:39:28.974 INFO Sync: Synced trip 1797046560833
+2026-12-12 09:39:34.196 INFO Sync: Synced trip 1797046560833

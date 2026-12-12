@@ -1,0 +1,48 @@
+2026-12-12 07:27:34.028 ERROR DriveService: Connection failed, reconnecting
+java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invokeSuspend(SppTransport.kt:41)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invoke(SppTransport.kt:8)
+	at com.victoris.ledger.obd.SppTransport$connect$2.invoke(SppTransport.kt:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:42)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:164)
+	at kotlinx.coroutines.BuildersKt.withContext(dex-id-7242c70fbe28da6af71b43668f656f905595d356-45715:1)
+	at com.victoris.ledger.obd.SppTransport.connect(SppTransport.kt:27)
+	at com.victoris.ledger.obd.DriveService.connectTransport(DriveService.kt:1012)
+	at com.victoris.ledger.obd.DriveService.runDriveLoop(DriveService.kt:448)
+	at com.victoris.ledger.obd.DriveService.access$runDriveLoop(DriveService.kt:113)
+	at com.victoris.ledger.obd.DriveService$runDriveLoop$1.invokeSuspend(DriveService.kt:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:113)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:589)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:823)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:720)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:707)
+Caused by: java.io.IOException
+	at android.bluetooth.BluetoothDevice.createRfcommSocket(BluetoothDevice.java:3610)
+	... 20 more
+
+2026-12-12 07:32:59.299 INFO Nav: Maps step: - | Driving with Google Maps | STRAIGHT | -
+2026-12-12 07:33:06.300 INFO Nav: Maps step: - | NE 3 | STRAIGHT | -
+2026-12-12 07:33:16.307 INFO Nav: Maps step: - | Head toward Service Rd | STRAIGHT | -
+2026-12-12 07:33:16.559 INFO Nav: Maps step: 450 m | Keep right to take the flyover | KEEP_RIGHT | -
+2026-12-12 07:34:09.349 INFO DriveService: Connected to OBD, timing suffix
+2026-12-12 07:34:09.362 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-12 07:34:11.952 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff103310331037102d103310331037102dffffff28184affffff341e6e3cff15ff0017ffffffffffffffffff0002ff4200d800baff05553681ffffff08eb0ce7368102caffffffffffffb493057effffffff3157313730303035ffffffffff00ff058fff0032030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9896.0
+2026-12-12 07:34:17.235 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-12 07:35:06.983 INFO DriveService: CNG run-out detected (VICTORIS), tank anchor reset to empty
+2026-12-12 07:36:07.914 INFO DriveService: rounds: avg 1159 ms, fast avg 661 ms, multi=off
+2026-12-12 07:37:59.141 INFO DriveService: rounds: avg 1112 ms, fast avg 635 ms, multi=off
+2026-12-12 07:39:50.820 INFO DriveService: rounds: avg 1116 ms, fast avg 638 ms, multi=off
+2026-12-12 07:41:50.690 INFO DriveService: rounds: avg 1198 ms, fast avg 678 ms, multi=off
+2026-12-12 07:43:49.439 INFO DriveService: rounds: avg 1187 ms, fast avg 682 ms, multi=off
+2026-12-12 07:45:44.739 INFO DriveService: rounds: avg 1152 ms, fast avg 654 ms, multi=off
+2026-12-12 07:47:37.704 INFO DriveService: rounds: avg 1129 ms, fast avg 628 ms, multi=off
+2026-12-12 07:49:31.768 INFO DriveService: rounds: avg 1140 ms, fast avg 647 ms, multi=off
+2026-12-12 07:51:23.290 INFO DriveService: rounds: avg 1115 ms, fast avg 633 ms, multi=off
+2026-12-12 07:53:23.211 INFO DriveService: rounds: avg 1199 ms, fast avg 670 ms, multi=off
+2026-12-12 07:55:26.756 INFO DriveService: rounds: avg 1235 ms, fast avg 702 ms, multi=off
+2026-12-12 07:57:06.284 INFO DriveService: Trip saved: 13.88678111111111 km
+2026-12-12 07:57:12.806 INFO Sync: Synced trip 1797041046620

@@ -1,0 +1,65 @@
+2026-12-14 16:37:04.807 INFO DriveService: Connected to OBD, timing suffix
+2026-12-14 16:37:04.810 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-14 16:37:09.067 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff0f200f400f300f570f200f400f300f57ffffff250aaeffffff131e8144ff09ff0018ffffffffffffffffff0002ff4e00e300c4ff40e734aeffffff09520ae134ae0c17ffffffffffffb4930582ffffffff3157313730303035ffffffffff00ff058fff0032030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9949.0
+2026-12-14 16:37:13.926 INFO DriveService: CNG fill detected: 35.45000076293945 -> 154.75 bar
+2026-12-14 16:37:15.061 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-14 16:39:06.270 INFO DriveService: rounds: avg 1172 ms, fast avg 665 ms, multi=off
+2026-12-14 16:42:12.538 INFO DriveService: Connected to OBD, timing suffix
+2026-12-14 16:42:12.546 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-14 16:42:57.096 INFO DriveService: Connected to OBD, timing suffix
+2026-12-14 16:42:57.101 INFO DriveService: Multi-PID on for 00:10:CC:4F:36:03
+2026-12-14 16:42:59.772 INFO ExtLevels: probe: 7E0 22F42F=7E8037F2231; 7E0 22002F=7E8037F2231; 7C0 221022=NO DATA; 720 2261B1=NO DATA; 700 22113C=NO DATA; 700 2211C4=NO DATA; 700 221F6D=NO DATA; 700 2210CD=NO DATA; 7E0 22F4A6=7E8037F2231; 720 22DD01=NO DATA; 7E6 2100=OK 6100ffffffffffffffffffffffffffffff10fa10ed10ea10ed10fa10ed10ea10edffffff2b0addffffff0121854fff0cff0018ffffffffffffffffff0002ff5500e500c3ff3faf359cffffff095e09b1359c0be9ffffffffffffb4930582ffffffff3157313730303035ffffffffff00ff058fff0032030000ffffffffffffffffffffffffffffffffffffffffffffffffff; PID31=9950.0
+2026-12-14 16:43:04.968 INFO DriveService: Multi-PID disabled for this session after 3 failures
+2026-12-14 16:45:06.108 INFO DriveService: rounds: avg 1263 ms, fast avg 715 ms, multi=off
+2026-12-14 16:46:56.501 INFO DriveService: rounds: avg 1103 ms, fast avg 630 ms, multi=off
+2026-12-14 16:48:44.797 INFO Nav: Maps step: - | Starting navigation… | STRAIGHT | -
+2026-12-14 16:48:45.054 INFO Nav: Maps step: - | Head southeast on Noida-Greater Noida Expy | STRAIGHT | -
+2026-12-14 16:48:46.053 INFO Nav: Maps step: 7.7 km | Take the exit | STRAIGHT | -
+2026-12-14 16:48:53.611 INFO DriveService: rounds: avg 1171 ms, fast avg 657 ms, multi=off
+2026-12-14 16:50:48.638 INFO DriveService: rounds: avg 1150 ms, fast avg 642 ms, multi=off
+2026-12-14 16:52:41.851 INFO DriveService: rounds: avg 1132 ms, fast avg 646 ms, multi=off
+2026-12-14 16:54:34.391 INFO DriveService: rounds: avg 1125 ms, fast avg 647 ms, multi=off
+2026-12-14 16:56:29.598 INFO DriveService: rounds: avg 1151 ms, fast avg 644 ms, multi=off
+2026-12-14 16:57:07.621 INFO Nav: Maps step: 1.0 km | Turn left toward शहीद मंगल पांडे मार्ग | LEFT | -
+2026-12-14 16:58:25.768 INFO DriveService: rounds: avg 1161 ms, fast avg 652 ms, multi=off
+2026-12-14 16:59:38.596 INFO Nav: Maps step: - | Turn right onto शहीद मंगल पांडे मार्ग | RIGHT | -
+2026-12-14 16:59:49.534 INFO Nav: Maps step: 850 m | Turn left | LEFT | -
+2026-12-14 17:00:18.552 INFO DriveService: rounds: avg 1127 ms, fast avg 641 ms, multi=off
+2026-12-14 17:02:14.252 INFO DriveService: rounds: avg 1156 ms, fast avg 652 ms, multi=off
+2026-12-14 17:03:54.826 INFO Nav: Maps step: - | at The Grent | STRAIGHT | -
+2026-12-14 17:04:08.795 INFO DriveService: rounds: avg 1145 ms, fast avg 652 ms, multi=off
+2026-12-14 17:06:03.278 INFO DriveService: rounds: avg 1144 ms, fast avg 652 ms, multi=off
+2026-12-14 17:07:56.893 INFO DriveService: rounds: avg 1136 ms, fast avg 645 ms, multi=off
+2026-12-14 17:09:51.799 INFO DriveService: rounds: avg 1149 ms, fast avg 646 ms, multi=off
+2026-12-14 17:11:46.070 INFO DriveService: rounds: avg 1142 ms, fast avg 650 ms, multi=off
+2026-12-14 17:13:40.078 INFO DriveService: rounds: avg 1140 ms, fast avg 652 ms, multi=off
+2026-12-14 17:15:34.719 INFO DriveService: rounds: avg 1146 ms, fast avg 647 ms, multi=off
+2026-12-14 17:17:29.201 INFO DriveService: rounds: avg 1144 ms, fast avg 649 ms, multi=off
+2026-12-14 17:19:25.117 INFO DriveService: rounds: avg 1159 ms, fast avg 651 ms, multi=off
+2026-12-14 17:21:18.909 INFO DriveService: rounds: avg 1137 ms, fast avg 651 ms, multi=off
+2026-12-14 17:23:15.098 INFO DriveService: rounds: avg 1161 ms, fast avg 660 ms, multi=off
+2026-12-14 17:25:12.892 INFO DriveService: rounds: avg 1177 ms, fast avg 656 ms, multi=off
+2026-12-14 17:27:06.402 INFO DriveService: rounds: avg 1135 ms, fast avg 650 ms, multi=off
+2026-12-14 17:29:02.413 INFO DriveService: rounds: avg 1160 ms, fast avg 657 ms, multi=off
+2026-12-14 17:30:58.999 INFO DriveService: rounds: avg 1165 ms, fast avg 657 ms, multi=off
+2026-12-14 17:32:53.695 INFO DriveService: rounds: avg 1146 ms, fast avg 650 ms, multi=off
+2026-12-14 17:34:46.567 INFO DriveService: rounds: avg 1128 ms, fast avg 647 ms, multi=off
+2026-12-14 17:36:42.085 INFO DriveService: rounds: avg 1155 ms, fast avg 648 ms, multi=off
+2026-12-14 17:38:36.832 INFO DriveService: rounds: avg 1147 ms, fast avg 651 ms, multi=off
+2026-12-14 17:40:29.212 INFO DriveService: rounds: avg 1123 ms, fast avg 643 ms, multi=off
+2026-12-14 17:42:19.914 INFO DriveService: rounds: avg 1107 ms, fast avg 622 ms, multi=off
+2026-12-14 17:44:09.703 INFO DriveService: rounds: avg 1097 ms, fast avg 622 ms, multi=off
+2026-12-14 17:45:58.217 INFO DriveService: rounds: avg 1085 ms, fast avg 624 ms, multi=off
+2026-12-14 17:47:49.320 INFO DriveService: rounds: avg 1110 ms, fast avg 620 ms, multi=off
+2026-12-14 17:49:37.393 INFO DriveService: rounds: avg 1080 ms, fast avg 622 ms, multi=off
+2026-12-14 17:51:27.049 INFO DriveService: rounds: avg 1096 ms, fast avg 621 ms, multi=off
+2026-12-14 17:53:15.835 INFO DriveService: rounds: avg 1087 ms, fast avg 619 ms, multi=off
+2026-12-14 17:55:04.715 INFO DriveService: rounds: avg 1088 ms, fast avg 619 ms, multi=off
+2026-12-14 17:56:53.170 INFO DriveService: rounds: avg 1084 ms, fast avg 622 ms, multi=off
+2026-12-14 17:58:44.212 INFO DriveService: rounds: avg 1110 ms, fast avg 627 ms, multi=off
+2026-12-14 18:00:34.869 INFO DriveService: rounds: avg 1106 ms, fast avg 624 ms, multi=off
+2026-12-14 18:02:25.544 INFO DriveService: rounds: avg 1106 ms, fast avg 625 ms, multi=off
+2026-12-14 18:04:16.064 INFO DriveService: rounds: avg 1105 ms, fast avg 625 ms, multi=off
+2026-12-14 18:04:41.824 INFO DriveService: ECU silent, re-init: ecu=silent
+2026-12-14 18:04:45.270 INFO DriveService: Trip saved: 39.532156111111064 km
+2026-12-14 18:04:53.784 INFO Sync: Synced trip 1797246776096
